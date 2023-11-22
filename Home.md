@@ -19,3 +19,8 @@ oc create -f class.yaml
 oc create -f deployment.yaml
 
 oc get pods -n nfs-provisioner
+
+
+https://pradiptabanerjee.medium.com/configure-openshift-image-registry-to-use-nfs-ff873fb70926
+
+
